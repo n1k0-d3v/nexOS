@@ -12,5 +12,5 @@ sudo adb devices
 sudo adb push zImage /tmp/zImage
 sudo adb shell ls -l /tmp/zImage
 
-6.sudo adb shell flash_image boot /tmp/zImage
+or use this: sudo adb shell flash_image boot /tmp/zImage
 sudo adb reboot
