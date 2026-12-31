@@ -6,11 +6,9 @@ Instalation:1. install bada 2.0 (needs a windows pc)
 3. download the .sh file and run it in terminal with sudo (if error with docker instal it (sudo apt install docker.io))
 4.install twrp 
 
-5. sudo apt install adb
-cd ~/wave/wave-kernel-omni/out/arch/arm/boot
-sudo adb devices
-sudo adb push zImage /tmp/zImage
+5.sudo adb devices
+sudo adb push ~/wave/wave-kernel-omni/out/arch/arm/boot/zImage /tmp/zImage
 sudo adb shell ls -l /tmp/zImage
 
-or use this: sudo adb shell flash_image boot /tmp/zImage
+sudo adb shell flash_image boot /tmp/zImage
 sudo adb reboot
